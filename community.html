@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oficina de RPG · Progress Viewer</title>
+  <link rel="stylesheet" href="community.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="community.html"><span class="mark">◆</span> Progress Viewer <small>Oficina</small></a>
+    <div class="header-tools"><button id="sound-toggle" type="button" aria-pressed="true">Som ligado</button></div>
+  </header>
+  <main id="app" class="shell"></main>
+  <input id="import-file" type="file" accept=".json,.rpg,application/json" hidden>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <script src="viewer-sound.js" defer></script>
+  <script src="community.js" defer></script>
+</body>
+</html>
